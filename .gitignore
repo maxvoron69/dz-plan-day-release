@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+runtime/
+# reports/ отслеживаем: это готовые отчёты и скриншоты проверок (часть сдачи)
+.env
+.env.*
+!.env.example
+out/
+.v2c/
+.video_agent/
+local-notes/
+private-backups/
